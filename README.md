@@ -7,6 +7,8 @@
 
 ![AI 生成论文首页](assets/paper-page1.png)
 
+**不想看长记录？先看这页大白话讲解**：用这次的真实分数和图，从敲命令讲到论文产出 → [autoresearch-walkthrough.html](https://z-zhixiang.github.io/ai-scientist-v3-run-log/autoresearch-walkthrough.html)
+
 ## 1. 结论
 
 - **跑通了**：用官方自带的 CPU 示例 `circpack`（26 个圆放进单位正方形，最大化半径之和），从任务草拟到论文编译完整走完，产出 **12 页 PDF**（见 `paper.pdf`、首页截图 `paper-page1.png`）。
@@ -107,5 +109,6 @@ docker build -t agentic-scientist/agent-cli:latest -f src/docker/agent-cli/Docke
 | `README.md` | 本记录 |
 | `paper.pdf` | AI 生成的论文（12 页） |
 | `run_circpack.sh` | 本机一键运行脚本 |
+| `autoresearch-walkthrough.html` | 大白话讲解页（单文件，图已内嵌） |
 | `local-patches.diff` | 对上游仓库的 3 处本地补丁（各加一行转发网关基址） |
 | `assets/paper-page1.png` | 论文首页截图 |
